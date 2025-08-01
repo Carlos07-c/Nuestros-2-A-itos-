@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2 Años Contigo💘</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+      background-color: #fff0f5;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    h1, h2 {
+      margin: 10px 0;
+      color: #c2185b;
+    }
+
+    .contador {
+      font-size: 1.5rem;
+      color: #333;
+      margin-top: 20px;
+    }
+
+    .frase {
+      font-size: 1.3rem;
+      color: #444;
+      max-width: 600px;
+    }
+
+    .timeline {
+      background-color: #fff;
+      padding: 40px 20px;
+      border-radius: 12px;
+      max-width: 800px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .moment {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 20px;
+      margin: 20px 0;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 20px;
+    }
+
+    .moment img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .moment-text {
+      text-align: left;
+    }
+
+    .moment-text h4 {
+      margin: 0;
+      color: #d63384;
+    }
+
+    .carta textarea {
+      width: 100%;
+      max-width: 700px;
+      height: 200px;
+      padding: 1rem;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      resize: vertical;
+      background: #fffafc;
+      margin-top: 20px;
+    }
+
+    footer {
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    /* Fondo animado básico */
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background: radial-gradient(#ffd6e0 1px, transparent 1px), radial-gradient(#ffe0f0 1px, transparent 1px);
+      background-position: 0 0, 25px 25px;
+      background-size: 50px 50px;
+      animation: twinkle 4s infinite linear;
+    }
+
+    @keyframes twinkle {
+      0% { opacity: 1; }
+      50% { opacity: 0.5; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="stars"></div>
+
+  <!-- Sección 1: Contador -->
+  <section>
+    <h1>💗Nuestro Tiempo Juntos💗</h1>
+    <p class="contador" id="contador">Cargando amor...</p>
+  </section>
+
+  <!-- Sección 2: Frase -->
+  <section>
+    <h2>Te amo musho mushote con toda mi alma 💘</h2>
+    <p class="frase">Gracias por estos dos años de amor, risas y recuerdos inolvidables.</p>
+  </section>
+
+  <!-- Sección 3: Línea de tiempo -->
+  <section class="timeline">
+    <h2>Nuestros Momentos</h2>
+
+    <div class="moment">
+      <img src="https://placekitten.com/300/300" alt="Foto 1">
+      <div class="moment-text">
+        <h4>29 sep 2023</h4>
+        <p>1ra foto como pareja</p>
+      </div>
+    </div>
+
+    <div class="moment">
+      <img src="https://placebear.com/300/300" alt="Foto 2">
+      <div class="moment-text">
+        <h4>5 oct 2023</h4>
+        <p>Nuestra 1ra cita</p>
+      </div>
+    </div>
+
+    <div class="moment">
+      <img src="https://placebeard.it/300x300" alt="Foto 3">
+      <div class="moment-text">
+        <h4>20 sep 2024</h4>
+        <p>Un día antes de nuestro 1er Aniversario</p>
+      </div>
+    </div>
+
+    <div class="moment">
+      <img src="https://picsum.photos/300" alt="Foto 4">
+      <div class="moment-text">
+        <h4>26 sep 2024</h4>
+        <p>Día de Juramento</p>
+      </div>
+    </div>
+
+    <div class="moment">
+      <img src="https://placekitten.com/301/301" alt="Foto 5">
+      <div class="moment-text">
+        <h4>15 feb 2025</h4>
+        <p>Juntos un día después de San Valentín</p>
+      </div>
+    </div>
+
+    <div class="moment">
+      <img src="https://placebear.com/301/301" alt="Foto 6">
+      <div class="moment-text">
+        <h4>16 feb 2025</h4>
+        <p>Un bonito día en pareja</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 4: Carta -->
+  <section class="carta">
+    <h2>Tu Carta para Ella💌</h2>
+    <textarea placeholder="Escribe aquí tu carta..."></textarea>
+  </section>
+
+  <footer>
+    Con musho amor, tu Armandito💘 | Hecho con HTML, CSS y mucho sentimiento.
+  </footer>
+
+  <!-- Contador en JS -->
+  <script>
+    const contador = document.getElementById('contador');
+    const inicio = new Date("2023-09-21T00:00:00");
+
+    function actualizarContador() {
+      const ahora = new Date();
+      const diff = ahora - inicio;
+
+      const segundos = Math.floor(diff / 1000) % 60;
+      const minutos = Math.floor(diff / 60000) % 60;
+      const horas = Math.floor(diff / 3600000) % 24;
+      const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const meses = Math.floor(dias / 30.44);
+      const anios = Math.floor(meses / 12);
+      const diasRestantes = dias % 30;
+
+      contador.innerHTML = `${anios} años, ${meses % 12} meses, ${diasRestantes} días, ${horas}h ${minutos}m ${segundos}s 💞`;
+    }
+
+    setInterval(actualizarContador, 1000);
+    actualizarContador();
+  </script>
+
+  <!-- Música de fondo (YouTube en oculto con autoplay) -->
+  <iframe width="0" height="0" style="display:none;" src="https://www.youtube.com/watch?v=VF-r5TtlT9w&list=RDVF-r5TtlT9w&start_radio=1" frameborder="0" allow="autoplay" allowfullscreen></iframe>
+
+</body>
+</html>
